@@ -19,11 +19,11 @@ public class StarfleetManager {
 	public static List<String> getShipDescriptionsSortedByFirePowerAndCommissionYear (Collection<Spaceship> fleet) {
 		List<Spaceship> sortedShips = new ArrayList<>(fleet);
 		Collections.sort(sortedShips, (ship1, ship2) -> {
-			int firePowerComparison = Integer.compare(ship1.getFirePower(), ship2.getFirePower());
+			int firePowerComparison = Integer.compare(ship2.getFirePower(), ship1.getFirePower());
 			if (firePowerComparison != 0){
 				return firePowerComparison;
 			}
-			int commissionYearComparison = Integer.compare(ship1.getCommissionYear(), ship2.getCommissionYear());
+			int commissionYearComparison = Integer.compare(ship2.getCommissionYear(), ship1.getCommissionYear());
 			if (commissionYearComparison != 0){
 				return commissionYearComparison;
 			}
