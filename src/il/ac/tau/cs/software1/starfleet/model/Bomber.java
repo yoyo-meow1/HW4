@@ -36,7 +36,6 @@ public class Bomber extends myAbstractBattleship {
 	@Override
 	public String toString(){
         return super.toString()
-        + "\n\tAnnualMaintenanceCost" + getAnnualMaintenanceCost()
-		+ "\n\tNumberOfTechnicians" + getNumberOfTechnicians();
+		+ "\n\tNumberOfTechnicians=" + getNumberOfTechnicians();
     }
 }
